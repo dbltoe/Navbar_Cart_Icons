@@ -19,7 +19,7 @@
  * template still holding a hand edit of the same thing -- is left alone.
  *
  * @package  NavbarCartIcons
- * @license  http://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
+ * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
  */
 
 if (!defined('IS_ADMIN_FLAG')) {

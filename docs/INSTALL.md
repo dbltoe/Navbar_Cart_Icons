@@ -18,10 +18,10 @@ zc_plugins/NavbarCartIcons/
 Upload it so it lands at:
 
 ```
-<your store root>/zc_plugins/NavbarCartIcons/v1.0.2/
+<your store root>/zc_plugins/NavbarCartIcons/v1.0.3/
 ```
 
-That directory should contain `manifest.php`, `readme.html`, `changelog.txt`,
+That directory should contain `manifest.php`, `README.md`, `changelog.txt`,
 and the `Installer/`, `admin/` and `catalog/` sub-directories.
 
 Nothing goes anywhere else. The plugin doesn't drop files into your `admin/`,
@@ -41,9 +41,11 @@ later.
 
 > Selecting the plugin shows an info panel on the right. Alongside the
 > description and the **Install / Uninstall / Disable** buttons you'll find
-> **ReadMe** and **GitHub** buttons, plus **Settings** once the plugin is
-> installed. ReadMe opens the full documentation and works whether or not the
-> plugin is installed.
+> **ReadMe**, **Forum Thread** and **GitHub** buttons, plus **Settings** once
+> the plugin is installed. ReadMe opens the full documentation (`README.md`)
+> inside the admin, in its own window; it is shown to superusers, and works
+> once the plugin is installed and enabled. Before that, the same `README.md`
+> is at the root of the download.
 
 The installer creates a **Navbar Cart Icons** configuration group and adds it
 to the Configuration menu. If the menu entry doesn't appear straight away, log
@@ -154,15 +156,15 @@ yourself: see [CUSTOMIZING.md](CUSTOMIZING.md).
 View source and check this URL loads:
 
 ```
-zc_plugins/NavbarCartIcons/v1.0.2/catalog/includes/templates/template_default/css/navbar_cart_icons.css
+zc_plugins/NavbarCartIcons/v1.0.3/catalog/includes/templates/template_default/css/navbar_cart_icons.css
 ```
 
 Zen Cart's shipped `zc_plugins/.htaccess` denies everything then explicitly
-re-allows `.css`, `.js` and `.html`, so on a normal Apache host this works. If
+re-allows web assets such as `.css` and `.js`, so on a normal Apache host this
+works. If
 your server ignores `.htaccess` — nginx, LiteSpeed without compatibility mode,
 or Apache with `AllowOverride None` plus its own deny rule — you may need a
-rule permitting those types under `zc_plugins/`. The same applies to the
-ReadMe link in Plugin Manager.
+rule permitting those types under `zc_plugins/`.
 
 ### After upgrading, the old styling is still showing
 

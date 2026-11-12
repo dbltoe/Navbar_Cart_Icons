@@ -3,6 +3,24 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] — 2026-11-11
+
+Plugin Manager and paperwork only. Nothing changes on the storefront or in
+the settings.
+
+### Changed
+
+- **License: GNU General Public License, version 3** (was version 2).
+- **readme.html is replaced by README.md.** The ReadMe button in Plugin
+  Manager opens it inside the admin, for superusers only, in its own window
+  (`index.php?cmd=navbar_cart_icons_readme`); it is no longer a public file
+  under `zc_plugins/`. The same README.md is at the root of the download. On
+  v1.5.8, v2.0 and v2.1 the button changes after Upgrade, when the installer
+  saves the panel again.
+
+Upgrading: put the v1.0.3 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager. Your settings are kept.
+
 ## [1.0.2] — 2026-10-28
 
 Plugin Manager only. Nothing changes on the storefront or in the settings.
@@ -76,6 +94,7 @@ uninstalling puts everything back.
 - While the plugin is switched off, Plugin Manager lists it as *Navbar Cart
   Icons - Mod Not Turned On*, on every supported release.
 
+[1.0.3]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.2
 [1.0.1]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.1
 [1.0.0]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.0
