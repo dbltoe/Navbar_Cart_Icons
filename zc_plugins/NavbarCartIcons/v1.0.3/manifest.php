@@ -3,7 +3,7 @@
  * Navbar Cart Icons -- plugin manifest.
  *
  * @package  NavbarCartIcons
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 // Only ever read by Plugin Manager, inside the admin, where this is defined.

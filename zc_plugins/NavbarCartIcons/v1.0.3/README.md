@@ -1,6 +1,6 @@
 # Navbar Cart Icons
 
-Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v3 · by My Zen Cart Host (dbltoe)
+Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 Puts a Shopping Cart icon and a Checkout icon beside the hamburger button of a ZCA Bootstrap navbar, on phones and tablets, whenever the cart has something in it. No template file is changed.
 
@@ -133,7 +133,7 @@ There's never a moment with no icons showing.
 
 Your settings survive an upgrade. Labels and help text are refreshed to the current version; values you've changed are never touched.
 
-**Version 1.0.3** moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
+**Version 1.0.3** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
 
 **Version 1.0.2** adds a Forum Thread button to the plugin's Plugin Manager panel, opening this plugin's support thread on the Zen Cart forum. Nothing changes on the storefront or in the settings.
 
@@ -191,8 +191,8 @@ Questions and bug reports go in the plugin's support thread on the Zen Cart foru
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 1.0.3 moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 1.0.3 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 
-Navbar Cart Icons is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Navbar Cart Icons is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
