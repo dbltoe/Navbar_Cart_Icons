@@ -189,6 +189,13 @@ Questions and bug reports go in the plugin's support thread on the Zen Cart foru
 | Database | Thirteen rows in `configuration` and one group. No tables of its own. |
 | Assets | One stylesheet, served from the plugin directory. No JavaScript, no CDN, no external services. |
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 1.0.3 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
