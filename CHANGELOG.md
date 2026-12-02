@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
-## [1.0.3] — 2026-11-11
+## [1.0.3] — 2026-12-02
 
 Plugin Manager and paperwork only. Nothing changes on the storefront or in
 the settings.
@@ -16,6 +16,8 @@ the settings.
   under `zc_plugins/`. The same README.md is at the root of the download. On
   v1.5.8, v2.0 and v2.1 the button changes after Upgrade, when the installer
   saves the panel again.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 Upgrading: put the v1.0.3 folder beside the old one and click **Upgrade** in
 Admin > Modules > Plugin Manager. Your settings are kept.
