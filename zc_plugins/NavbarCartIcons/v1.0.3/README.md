@@ -1,6 +1,6 @@
 # Navbar Cart Icons
 
-Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Puts a Shopping Cart icon and a Checkout icon beside the hamburger button of a ZCA Bootstrap navbar, on phones and tablets, whenever the cart has something in it. No template file is changed.
 
