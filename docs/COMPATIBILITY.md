@@ -155,10 +155,16 @@ Zen Cart actually calls — `executeInstall`, `executeUpgrade`,
 every scan on v2.2+ (`upsertMany()`), but on v1.5.8/v2.0/v2.1 it calls
 Eloquent's `upsert($values, ['id'], ['infs'])`, which rewrites only `infs`. So
 the *Mod Not Turned On* notice in the name would freeze on those releases. The
-plugin's `admin/includes/functions/extra_functions/navbar_cart_icons_admin.php`,
-which those releases load on every admin page, corrects the stored name on the
+plugin's admin observer,
+`admin/includes/classes/observers/auto.navbar_cart_icons_admin.php`, corrects the stored name on the
 Plugin Manager page when it disagrees with `NAVBAR_CART_ICONS_STATUS`, and the
-uninstaller puts the plain name back. The same reasoning applies to
+uninstaller puts the plain name back. It is an observer and not an
+`extra_functions` file because v1.5.8 through v2.3 load a plugin's admin
+`extra_functions` in `application_bootstrap.php`, before
+`init_db_config_read.php` has defined the configuration constants, so a check
+there never sees `NAVBAR_CART_ICONS_STATUS` (that was the fault in v1.0.3 and
+earlier). `init_observers.php` builds admin observers after the configuration
+is read, on every supported release. The same reasoning applies to
 `pluginDescription`: its one state-dependent part, the Settings button, is
 correct on those releases only because the installer saves the description
 again at Install, Upgrade and Uninstall.

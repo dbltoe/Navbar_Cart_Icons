@@ -3,6 +3,26 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.4] — 2026-12-09
+
+Plugin Manager only. Nothing changes on the storefront or in the settings.
+
+### Fixed
+
+- **The plugin's name in Plugin Manager follows the setting on v1.5.8, v2.0
+  and v2.1.** The name reads "Navbar Cart Icons - Mod Not Turned On" while
+  the plugin is installed but *Enable Navbar Cart Icons?* is off, and plain
+  "Navbar Cart Icons" once it is on. Before, the name never changed on those
+  releases: the check lived in an admin `extra_functions` file, which Zen
+  Cart v1.5.8 through v2.3 load before the settings are read, so it never saw
+  the setting. It is now an admin observer
+  (`admin/includes/classes/observers/auto.navbar_cart_icons_admin.php`), which
+  every supported release builds after the settings are read. v2.2 and later
+  were not affected, because they refresh the name by themselves.
+
+Upgrading: put the v1.0.4 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager. Your settings are kept.
+
 ## [1.0.3] — 2026-12-02
 
 Plugin Manager and paperwork only. Nothing changes on the storefront or in
@@ -95,6 +115,7 @@ uninstalling puts everything back.
 - While the plugin is switched off, Plugin Manager lists it as *Navbar Cart
   Icons - Mod Not Turned On*, on every supported release.
 
+[1.0.4]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.4
 [1.0.3]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.2
 [1.0.1]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.1

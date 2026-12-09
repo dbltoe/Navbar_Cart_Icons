@@ -73,7 +73,7 @@ $nciForumUrl = 'https://www.zen-cart.com/threads/207454?page=1#post-1347785';
  * The name and not the description, because plugin_control.description is
  * frozen at first insert on v1.5.8/v2.0/v2.1 and a notice there would never
  * clear. The name is kept honest on every release by the plugin's own admin
- * extra_functions file. It is plain text by necessity: plugin_control.name is
+ * observer (admin/includes/classes/observers/auto.navbar_cart_icons_admin.php). It is plain text by necessity: plugin_control.name is
  * varchar(64) and the plugin list echoes it unescaped, so markup could be
  * truncated mid-tag.
  */
@@ -143,7 +143,7 @@ $nciLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.3',
+    'pluginVersion' => 'v1.0.4',
     'pluginName' => $nciName,
     'pluginDescription' =>
         'Puts a Shopping Cart icon and a Checkout icon beside the hamburger button of '
@@ -162,7 +162,7 @@ return [
     // has to be right the first time a store installs. Zero until the Library
     // accepts the listing and assigns one.
     'pluginId' => 3014,
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $nciGithubUrl,
     'pluginGroups' => [],
