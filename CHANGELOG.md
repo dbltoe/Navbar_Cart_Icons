@@ -3,6 +3,14 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.5] — 2026-12-20
+
+Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+No other changes.
+
+Upgrading: put the v1.0.5 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager. Your settings are kept.
+
 ## [1.0.4] — 2026-12-09
 
 Plugin Manager only. Nothing changes on the storefront or in the settings.
@@ -115,6 +123,7 @@ uninstalling puts everything back.
 - While the plugin is switched off, Plugin Manager lists it as *Navbar Cart
   Icons - Mod Not Turned On*, on every supported release.
 
+[1.0.5]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.5
 [1.0.4]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.4
 [1.0.3]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Navbar_Cart_Icons/releases/tag/v1.0.2

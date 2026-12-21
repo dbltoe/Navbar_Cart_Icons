@@ -1,6 +1,6 @@
 # Navbar Cart Icons
 
-Version 1.0.4 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.5 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Puts a Shopping Cart icon and a Checkout icon beside the hamburger button of a ZCA Bootstrap navbar, on phones and tablets, whenever the cart has something in it. No template file is changed.
 
@@ -33,7 +33,7 @@ The first version was a hand edit of the template's `tpl_header.php`. It worked,
 
 ## Installing
 
-1. Upload the `zc_plugins/NavbarCartIcons/` directory from this package so it lands at `<your store>/zc_plugins/NavbarCartIcons/v1.0.4/`. Nothing goes anywhere else.
+1. Upload the `zc_plugins/NavbarCartIcons/` directory from this package so it lands at `<your store>/zc_plugins/NavbarCartIcons/v1.0.5/`. Nothing goes anywhere else.
 2. In your admin, go to **Modules → Plugin Manager**, select **Navbar Cart Icons**, and click **Install**.
 3. Open your storefront on a phone (or narrow the browser window) and add something to the cart. The icons are beside the hamburger.
 
@@ -98,7 +98,7 @@ If your brand is an image that mustn't be clipped, switch the setting off and si
 Spacing, size and colors come from the settings and are written into the page as one inline rule just before `</head>`. Everything else is in the stylesheet:
 
 ```
-zc_plugins/NavbarCartIcons/v1.0.4/catalog/includes/templates/template_default/css/navbar_cart_icons.css
+zc_plugins/NavbarCartIcons/v1.0.5/catalog/includes/templates/template_default/css/navbar_cart_icons.css
 ```
 
 Three ways to change it, in increasing order of commitment:
